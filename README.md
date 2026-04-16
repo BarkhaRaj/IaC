@@ -1,0 +1,2 @@
+# IaC
+Minimising maunal approach 
